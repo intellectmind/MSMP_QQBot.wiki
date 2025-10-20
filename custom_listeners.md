@@ -1,6 +1,6 @@
 # 启用此项需使用启动方式2
 
-基础规则参数解释：
+### 基础规则参数解释：
   name          - 规则唯一标识符（用于日志记录和管理）
   description   - 规则的详细描述
   enabled       - 是否启用此规则 (true/false)
@@ -8,13 +8,13 @@
   qq_message    - 匹配时向QQ群发送的消息
   server_command- 匹配时向服务端执行的指令
 
-高级规则参数解释：
+### 高级规则参数解释：
   case_sensitive - 是否大小写敏感 (默认: false)
   trigger_limit  - 触发次数限制 (0=无限制, 默认: 0)
   trigger_cooldown - 冷却时间(秒) (0=无冷却, 默认: 0)
   conditions     - 执行条件列表 (详见条件配置说明)
 
-限制说明：
+### 限制说明：
   - qq_message 和 server_command 至少需要配置一个（不能同时为空）
   - pattern 是必需的，且必须是有效的正则表达式
   - 支持无限个规则
